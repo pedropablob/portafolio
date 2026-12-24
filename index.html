@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Pablo Beltrán · Diseñador UX/UI &amp; Gráfico</title>
+  <meta name="description" content="Portafolio de Pedro Pablo Beltrán, diseñador UX/UI y gráfico. Proyectos de interacción, editorial, identidad visual, tipografía e ilustración.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Lora:wght@400;600;700&family=Montserrat:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navegación fija -->
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__logo">PPB</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#trabajos">Contenidos</a>
+      <a href="#ux-ui">01 UX/UI</a>
+      <a href="#editorial">02 Editorial</a>
+      <a href="#identidad">03 Identidad</a>
+      <a href="#tipografia">04 Tipografía</a>
+      <a href="#ilustracion">05 Ilustración</a>
+      <a href="#contacto" class="nav__cta">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ==================== PÁGINA 1: PORTADA ==================== -->
+  <section class="hero" id="inicio">
+    <div class="hero__stack">
+      <div class="card card--back">
+        <span class="card__meta card__meta--top">Diseñador UX/UI &amp; Gráfico</span>
+        <span class="card__meta card__meta--bottom">Pedro Pablo Beltrán</span>
+      </div>
+      <div class="card card--front" aria-label="Portafolio">
+        <span class="w w1">PORTA</span>
+        <span class="w w2">PORTA</span>
+        <span class="w w3">FOLIO</span>
+        <span class="w w4">PORTA</span>
+        <span class="w w5">FOLIO</span>
+        <span class="w w6">FOLIO</span>
+      </div>
+    </div>
+    <a href="#sobre-mi" class="hero__scroll">Desliza <span>↓</span></a>
+  </section>
+
+  <!-- ==================== PÁGINA 2: HOLA! / SOBRE MÍ ==================== -->
+  <section class="about" id="sobre-mi">
+    <div class="about__canvas">
+      <!-- Columna izquierda: Polaroid + Nametag + Contáctame -->
+      <div class="about__left reveal">
+        <div class="about__identity">
+          <figure class="polaroid">
+            <img src="assets/img/perfil.jpg" alt="Retrato de Pedro Pablo Beltrán">
+          </figure>
+          <div class="nametag">
+            <p class="nametag__hello">HELLO</p>
+            <p class="nametag__my">MY NAME IS</p>
+            <p class="nametag__name">Pedro Pablo<br>Beltrán</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Contáctame</h3>
+          <a href="https://instagram.com/ciantastico" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>@ciantastico</span>
+          </a>
+          <a href="mailto:ppbeltransilva@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg>
+            <span>ppbeltransilva@gmail.com</span>
+          </a>
+          <a href="tel:+56950641391">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>
+            <span>+56 9 50 6413 91</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Columna derecha: HOLA! + Libreta + Post-it + Stickers -->
+      <div class="about__right reveal">
+        <h2 class="about__hola">HOLA!</h2>
+
+        <div class="notebook">
+          <div class="notebook__inner">
+            <h3>Sobre mí</h3>
+            <p>"Soy Pedro Pablo, diseñador en formación y creador visual. Actualmente curso el cuarto año en la eAD PUCV. Mi trabajo transita entre la ilustración digital, el diseño de interacción y el diseño gráfico. Disfruto experimentando con herramientas técnicas y manuales para dar vida a conceptos que conecten con las personas y resuelvan problemas reales."</p>
+
+            <h3>Educación</h3>
+            <div class="edu">
+              <strong>Bachiller en Diseño</strong>
+              <span>e[ad] Escuela de Arquitectura y Diseño – Pontificia Universidad Católica de Valparaíso.</span>
+              <span>2023 - 2025</span>
+            </div>
+            <div class="edu">
+              <strong>Diseño con mención en interacción</strong>
+              <span>e[ad] Escuela de Arquitectura y Diseño – Pontificia Universidad Católica de Valparaíso.</span>
+              <span>2023 - presente</span>
+            </div>
+
+            <h3>Idiomas</h3>
+            <p>Español C2 (Nativo)<br>Ingles B2 (Intermedio alto)</p>
+
+            <div class="hab-row">
+              <h3>Habilidades</h3>
+              <svg class="hab-arrow" viewBox="0 0 220 96" fill="none" aria-hidden="true">
+                <path d="M4 16 C 85 12, 198 14, 192 54 C 188 76, 174 82, 158 88" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M167 74 L156 89 L174 91" stroke="#141414" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="sticky-row">
+          <div class="sticky">
+            <ul>
+              <li>Creatividad</li>
+              <li>Comunicación efectiva</li>
+              <li>Adaptabilidad</li>
+              <li>Organización</li>
+              <li>Trabajo en equipo</li>
+              <li>Resolución de problemas</li>
+              <li>Pensamiento estratégico</li>
+              <li>Aprendizaje continuo</li>
+            </ul>
+          </div>
+          <div class="stickers">
+            <img class="sticker sticker--pucv" src="assets/img/sticker-pucv.png" alt="Sello Pontificia Universidad Católica de Valparaíso">
+            <img class="sticker sticker--ead" src="assets/img/sticker-ead.png" alt="e[ad] Escuela de Arquitectura y Diseño PUCV">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 3: SOFTWARE & CONTENIDOS ==================== -->
+  <section class="section" id="trabajos">
+    <div class="container">
+      <h2 class="h-line reveal">Software</h2>
+      <img class="software__img reveal" src="assets/img/software.jpg" alt="Íconos de Photoshop, Illustrator, InDesign, Premiere, VS Code, Figma, AutoCAD, Fusion 360, Blender y Clip Studio Paint">
+
+      <h2 class="display reveal">Contenidos</h2>
+      <div class="index">
+        <a href="#ux-ui" class="index__item index__item--01 reveal">
+          <span class="num">01</span>
+          <span class="title">UX/UI</span>
+          <span class="desc">Municipalidad El Monte, Zona Inestable.</span>
+        </a>
+        <a href="#identidad" class="index__item index__item--03 reveal">
+          <span class="num">03</span>
+          <span class="title">Identidad Visual</span>
+          <span class="desc">El mercadillo, Amarena, Nutreet</span>
+        </a>
+        <div class="index__spacer" aria-hidden="true"></div>
+        <a href="#editorial" class="index__item index__item--02 reveal">
+          <span class="num">02</span>
+          <span class="title">Editorial</span>
+          <span class="desc">Re-edición, Folleto cientifico</span>
+        </a>
+        <a href="#tipografia" class="index__item index__item--04 reveal">
+          <span class="num">04</span>
+          <span class="title">Tipografía</span>
+          <span class="desc">Elaris, Cianscriptum.</span>
+        </a>
+        <a href="#ilustracion" class="index__item index__item--05 reveal">
+          <span class="num">05</span>
+          <span class="title">Ilustración</span>
+          <span class="desc">Servicios de limpieza, Fungi, portadas.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINAS 4–6: 01·UX/UI ==================== -->
+  <section class="section" id="ux-ui">
+    <div class="container">
+      <h2 class="chapter reveal"><span>01</span>·UX/UI</h2>
+
+      <!-- Página 4: Municipalidad El Monte -->
+      <article class="project">
+        <div class="reveal">
+          <h3 class="project__title">Rediseño página web municipal</h3>
+          <p class="project__sub">Sitio web municipal (Diseño desde el código, ead PUCV)</p>
+        </div>
+
+        <div class="intro-3col reveal">
+          <div class="ruled-text">
+            <p>Este proyecto aborda el rediseño integral de la interfaz del portal de la Municipalidad de El Monte. El objetivo central fue modernizar la presencia digital de la comuna, estructurando de manera clara y accesible la información ciudadana, desde la agenda del Concejo Municipal hasta los portales de trámites y noticias. Se trabajó en conjunto con Fabián Flores.</p>
+          </div>
+          <div class="plain-text">
+            <p>Más allá de la propuesta gráfica, el proyecto fue maquetado y programado funcionalmente. Su construcción técnica se basó en una arquitectura web responsiva y modular, manteniendo una rigurosa separación estructural entre los archivos de HTML (semántica), CSS (estilos) y JavaScript (interacciones), asegurando un entorno de código limpio y escalable.</p>
+          </div>
+          <div class="intro-logo">
+            <img src="assets/img/elmonte-logo.jpg" alt="Logo Municipalidad de El Monte - Donde nace la patria">
+          </div>
+        </div>
+
+        <div class="screens-elmonte reveal">
+          <img class="zoom" src="assets/img/elmonte-screen-1.jpg" alt="Página principal del portal rediseñado de la Municipalidad de El Monte">
+          <img class="zoom" src="assets/img/elmonte-screen-2.jpg" alt="Sección Concejo Municipal del portal de El Monte">
+          <div class="screens-elmonte__col3">
+            <img class="zoom" src="assets/img/elmonte-screen-3.jpg" alt="Sección Noticias e Información Comunal de El Monte">
+            <div class="swatches swatches--3">
+              <div class="swatch">
+                <i style="background:#F2A900"></i>
+                <p class="swatch__rgbhead">R=242 G=169 B=0</p>
+                <dl class="swatch__meta">
+                  <div><dt>HEX</dt><dd>N.ºF2A900</dd></div>
+                  <div><dt>RGB</dt><dd>242, 169, 0</dd></div>
+                  <div><dt>HSB</dt><dd>42, 100%, 95%</dd></div>
+                  <div><dt>CMYK</dt><dd>3, 38, 96, 0</dd></div>
+                </dl>
+                <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+              </div>
+              <div class="swatch">
+                <i style="background:#23497C"></i>
+                <p class="swatch__rgbhead">R=35 G=73 B=124</p>
+                <dl class="swatch__meta">
+                  <div><dt>HEX</dt><dd>N.º23497C</dd></div>
+                  <div><dt>RGB</dt><dd>35, 73, 124</dd></div>
+                  <div><dt>HSB</dt><dd>214, 72%, 49%</dd></div>
+                  <div><dt>CMYK</dt><dd>95, 72, 24, 10</dd></div>
+                </dl>
+                <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+              </div>
+              <div class="swatch">
+                <i style="background:#F5F7F9"></i>
+                <p class="swatch__rgbhead">R=245 G=247 B=249</p>
+                <dl class="swatch__meta">
+                  <div><dt>HEX</dt><dd>N.ºF5F7F9</dd></div>
+                  <div><dt>RGB</dt><dd>245, 247, 249</dd></div>
+                  <div><dt>HSB</dt><dd>210, 2%, 98%</dd></div>
+                  <div><dt>CMYK</dt><dd>5, 2, 2, 0</dd></div>
+                </dl>
+                <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="specs-row reveal">
+          <div class="typecard" style="--accent:#23497C">
+            <small>Tipografía principal · Títulos y encabezados</small>
+            <strong style="font-family:'Lora', Georgia, serif">Lora (Serif)</strong>
+            <p>Aporta un carácter editorial, institucional y cercano que dialoga con la tradición histórica de El Monte, otorgando jerarquía clara a los títulos de sección y encabezados principales. Pesos utilizados: Regular (400), SemiBold (600) y Bold (700).</p>
+          </div>
+          <div class="typecard" style="--accent:#23497C">
+            <small>Tipografía secundaria · Interfaz y lectura</small>
+            <strong style="font-family:'Montserrat', Arial, sans-serif">Montserrat (Sans-serif)</strong>
+            <p>Seleccionada por su alta legibilidad en pantallas, estructura geométrica limpia y versatilidad de pesos (400, 500, 600 y 700) para barras de navegación, botones, tablas de datos, etiquetas y párrafos extensos.</p>
+          </div>
+          <figure class="qr">
+            <img src="assets/img/elmonte-qr.jpg" alt="Código QR al sitio web de la Municipalidad de El Monte">
+            <figcaption>Link al sitio web</figcaption>
+          </figure>
+        </div>
+
+        <!-- Página 5: Diseño web responsivo -->
+        <div class="page-break-block reveal">
+          <h4 class="project__minor">Diseño web responsivo</h4>
+          <img class="zoom" src="assets/img/elmonte-responsive.jpg" alt="Diseño web responsivo de la Municipalidad de El Monte en laptops y smartphones">
+        </div>
+      </article>
+
+      <!-- Página 6: Zona Inestable -->
+      <article class="project">
+        <h3 class="project__title reveal">Página web creada en base a<br>juego de mesa</h3>
+
+        <div class="zona-intro reveal">
+          <div class="ruled-text">
+            <p>Diseño UI y maquetación web para el proyecto 'Zona Inestable'. El objetivo fue estructurar la información de un juego de mesa físico sus reglas, fundamentos y componentes en una experiencia digital de navegación intuitiva. Se diseñó una landing page clara y responsiva que guía al usuario paso a paso, utilizando una estética lúdica pero geométrica que dialoga directamente con la identidad visual del juego original.</p>
+          </div>
+          <img class="zoom" src="assets/img/zona-hero.jpg" alt="Hero de la página web Zona Inestable">
+        </div>
+
+        <div class="screens-3col reveal">
+          <img class="zoom" src="assets/img/zona-screen-1.jpg" alt="Zona Inestable: ¿Qué es?, ¿Cómo se juega? y mecánicas físicas">
+          <img class="zoom" src="assets/img/zona-screen-2.jpg" alt="Zona Inestable: Los componentes, el juego en acción, Partitura PIX y fundamento">
+          <img class="zoom" src="assets/img/zona-screen-3.jpg" alt="Zona Inestable: Estructura e interacciones, referencias y herramientas usadas">
+        </div>
+
+        <div class="specs-row reveal">
+          <div class="typecard" style="--accent:#1f2a44">
+            <small>Tipografía principal · Títulos y encabezados</small>
+            <strong style="font-family:'Syne', sans-serif">Syne (Sans-serif)</strong>
+            <p>Seleccionada por su marcado carácter geométrico y contemporáneo, ideal para transmitir la tensión estructural del juego. Otorga una fuerte jerarquía visual y personalidad a los títulos principales. Pesos utilizados: Bold (700) y ExtraBold (800).</p>
+          </div>
+          <div class="typecard" style="--accent:#9C3D42">
+            <small>Tipografía secundaria · Interfaz y lectura</small>
+            <strong style="font-family:'Space Grotesk', sans-serif">Space Grotesk (Sans-serif)</strong>
+            <p>Elegida por su excelente legibilidad en pantallas y su estética técnica que dialoga con las mecánicas del simulador de físicas. Permite una lectura fluida en las descripciones de reglas, botones y menús de navegación. Pesos utilizados: SemiBold (600), Bold (700) y ExtraBold (800)</p>
+          </div>
+          <figure class="qr">
+            <img src="assets/img/zona-qr.jpg" alt="Código QR al sitio web de Zona Inestable">
+            <figcaption>Link al sitio web</figcaption>
+          </figure>
+        </div>
+
+        <div class="swatches swatches--3 swatches--zona reveal">
+          <div class="swatch">
+            <i style="background:#EEC4C4"></i>
+            <p class="swatch__rgbhead">R=238 G=196 B=196</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºEEC4C4</dd></div>
+              <div><dt>RGB</dt><dd>238, 196, 196</dd></div>
+              <div><dt>HSB</dt><dd>0, 18%, 93%</dd></div>
+              <div><dt>CMYK</dt><dd>6, 29, 18, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#9C3D42"></i>
+            <p class="swatch__rgbhead">R=156 G=61 B=66</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.º9C3D42</dd></div>
+              <div><dt>RGB</dt><dd>156, 61, 66</dd></div>
+              <div><dt>HSB</dt><dd>357, 61%, 61%</dd></div>
+              <div><dt>CMYK</dt><dd>27, 82, 62, 24</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#FFFFFF"></i>
+            <p class="swatch__rgbhead">R=255 G=255 B=255</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºFFFFFF</dd></div>
+              <div><dt>RGB</dt><dd>255, 255, 255</dd></div>
+              <div><dt>HSB</dt><dd>0, 0%, 100%</dd></div>
+              <div><dt>CMYK</dt><dd>0, 0, 0, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINAS 7–8: 02·DISEÑO EDITORIAL ==================== -->
+  <section class="section" id="editorial">
+    <div class="container">
+      <h2 class="chapter reveal"><span>02</span>·Diseño Editorial</h2>
+
+      <!-- Página 7: Paisajes Cordilleranos -->
+      <article class="project">
+        <div class="editorial-paisajes reveal">
+          <div class="editorial-paisajes__left">
+            <h3 class="project__title">Paisajes Cordilleranos</h3>
+            <p class="project__sub">Re-edición<br>Ada M. Elflein, 1917 (Taller de la Ocasión Editorial, ead PUCV)</p>
+            <div class="ruled-text">
+              <p>Proyecto de diagramación y rediseño enfocado en mantener el tono poético-histórico del relato original. La estructura interior propone una lectura fluida mediante dos bloques de texto paralelos sin encabezados, priorizando el respiro de la mancha tipográfica.</p>
+              <p>Se utilizó la tipografía clásica Caslon (Serif) para asegurar la legibilidad y respetar la herencia de la época. Las fotografías de archivo de Germán Wiederhold Piwonka rompen la grilla de forma apaisada, generando pausas visuales que conectan al lector con el entorno andino.</p>
+            </div>
+          </div>
+          <img class="zoom" src="assets/img/paisajes.jpg" alt="Libro Paisajes Cordilleranos: portada, contraportada y páginas interiores">
+        </div>
+      </article>
+
+      <!-- Página 8: Reino Fungi -->
+      <article class="project">
+        <div class="reveal">
+          <h3 class="project__title">Reino Fungi</h3>
+          <p class="project__sub">Infografía Científica<br>Diseño de Información (Taller de la Ocasión Editorial, ead PUCV)</p>
+        </div>
+
+        <div class="fungi-top reveal">
+          <img class="zoom" src="assets/img/fungi-acordeon.jpg" alt="Infografía desplegable tipo acordeón sobre el Reino Fungi">
+          <div class="ruled-text">
+            <p>Este proyecto traduce datos biológicos sobre el ecosistema fúngico del Parque Nacional La Campana en un lenguaje visual accesible. A través de un formato desplegable en acordeón, el diseño crea una experiencia de lectura progresiva. El usuario avanza desde el estudio del ciclo de vida y la morfología del hongo, hasta revelar una gran ilustración continua que detalla la red miceliar subterránea y su interconexión con el bosque.</p>
+          </div>
+        </div>
+
+        <div class="fungi-bottom reveal">
+          <img class="zoom" src="assets/img/fungi-cajas.jpg" alt="Estuche del desplegable Reino Fungi">
+          <img class="zoom" src="assets/img/fungi-verde.jpg" alt="Cara exterior verde del desplegable Reino Fungi">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINAS 9–11: 03·IDENTIDAD VISUAL ==================== -->
+  <section class="section section--identidad" id="identidad">
+    <div class="container">
+      <h2 class="chapter reveal"><span>03</span>·Identidad Visual</h2>
+
+      <!-- Página 9: Emporio el Mercadillo -->
+      <article class="project brand reveal">
+        <div class="brand__info">
+          <img class="brand__logo" src="assets/img/mercadillo-logo.jpg" alt="Logo Emporio el Mercadillo">
+          <div class="ruled-text">
+            <p>Desarrollo de identidad visual y sistema de plantillas para redes sociales 'Emporio el Mercadillo', un negocio local del Barrio Puerto de Valparaíso dedicado a los productos naturales. La propuesta gráfica busca digitalizar la esencia del emporio tradicional, utilizando una paleta cromática cálida (tonos tierra y crema) que evoca lo artesanal y orgánico. Se diseñó un sistema tipográfico y compositivo que equilibra un tono cercano con una alta legibilidad.</p>
+          </div>
+          <div class="swatches swatches--3">
+            <div class="swatch">
+              <i style="background:#3B200F"></i>
+              <p class="swatch__rgbhead">R=59 G=32 B=15</p>
+              <dl class="swatch__meta">
+                <div><dt>HEX</dt><dd>N.º3B200F</dd></div>
+                <div><dt>RGB</dt><dd>59, 32, 15</dd></div>
+                <div><dt>HSB</dt><dd>23, 75%, 23%</dd></div>
+                <div><dt>CMYK</dt><dd>49, 73, 79, 76</dd></div>
+              </dl>
+              <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+            </div>
+            <div class="swatch">
+              <i style="background:#AF7B28"></i>
+              <p class="swatch__rgbhead">R=175 G=123 B=40</p>
+              <dl class="swatch__meta">
+                <div><dt>HEX</dt><dd>N.ºAF7B28</dd></div>
+                <div><dt>RGB</dt><dd>175, 123, 40</dd></div>
+                <div><dt>HSB</dt><dd>37, 77%, 69%</dd></div>
+                <div><dt>CMYK</dt><dd>25, 48, 92, 17</dd></div>
+              </dl>
+              <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+            </div>
+            <div class="swatch">
+              <i style="background:#F1DEBE"></i>
+              <p class="swatch__rgbhead">R=241 G=222 B=190</p>
+              <dl class="swatch__meta">
+                <div><dt>HEX</dt><dd>N.ºF1DEBE</dd></div>
+                <div><dt>RGB</dt><dd>241, 222, 190</dd></div>
+                <div><dt>HSB</dt><dd>38, 21%, 95%</dd></div>
+                <div><dt>CMYK</dt><dd>7, 13, 29, 0</dd></div>
+              </dl>
+              <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+            </div>
+          </div>
+        </div>
+        <img class="zoom" src="assets/img/mercadillo.jpg" alt="Plantillas de Instagram para Emporio el Mercadillo">
+      </article>
+    </div>
+
+    <!-- Página 10: Nutreet (pegada al borde derecho para que la sombra tenga sentido) -->
+    <article class="project brand brand--nutreet brand--bleed-right reveal">
+      <div class="brand__info">
+        <img class="brand__logo brand__logo--nutreet" src="assets/img/nutreet-logo.jpg" alt="Logo Nutreet - Simple, Real, Delicioso!">
+        <div class="ruled-text">
+          <p>Desarrollo identidad visual y packaging. La marca se trata de productos saludables. El proyecto es un sistema gráfico aplicado a diversos formatos físicos, desde etiquetas envolventes para Mantequilla de Maní hasta envases flexibles (flow pack) para barras energéticas. Se utilizó una codificación de colores vibrantes para diferenciar rápidamente las variedades de producto. El logotipo sigue esta temática atractiva y vibrante.</p>
+        </div>
+        <div class="swatches swatches--5">
+          <div class="swatch">
+            <i style="background:#8D4E1C"></i>
+            <p class="swatch__rgbhead">R=141 G=78 B=28</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.º8D4E1C</dd></div>
+              <div><dt>RGB</dt><dd>141, 78, 28</dd></div>
+              <div><dt>HSB</dt><dd>27, 80%, 55%</dd></div>
+              <div><dt>CMYK</dt><dd>31, 67, 95, 32</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#FFD200"></i>
+            <p class="swatch__rgbhead">R=255 G=210 B=0</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºFFD200</dd></div>
+              <div><dt>RGB</dt><dd>255, 210, 0</dd></div>
+              <div><dt>HSB</dt><dd>49, 100%, 100%</dd></div>
+              <div><dt>CMYK</dt><dd>0, 17, 92, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#00AC21"></i>
+            <p class="swatch__rgbhead">R=0 G=172 B=33</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.º00AC21</dd></div>
+              <div><dt>RGB</dt><dd>0, 172, 33</dd></div>
+              <div><dt>HSB</dt><dd>132, 100%, 67%</dd></div>
+              <div><dt>CMYK</dt><dd>79, 0, 100, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#D42D81"></i>
+            <p class="swatch__rgbhead">R=212 G=45 B=129</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºD42D81</dd></div>
+              <div><dt>RGB</dt><dd>212, 45, 129</dd></div>
+              <div><dt>HSB</dt><dd>330, 79%, 83%</dd></div>
+              <div><dt>CMYK</dt><dd>13, 92, 8, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#CE1119"></i>
+            <p class="swatch__rgbhead">R=206 G=17 B=25</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºCE1119</dd></div>
+              <div><dt>RGB</dt><dd>206, 17, 25</dd></div>
+              <div><dt>HSB</dt><dd>357, 92%, 81%</dd></div>
+              <div><dt>CMYK</dt><dd>11, 100, 97, 3</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+        </div>
+      </div>
+      <div class="brand__media">
+        <img class="zoom" src="assets/img/nutreet.jpg" alt="Packaging Nutreet: frasco de Mantequilla de Maní y barras energéticas Dark Sweet y White Sweet">
+      </div>
+    </article>
+
+    <!-- Página 11: Amarena (pegada al borde derecho para que el papel sangré naturalmente) -->
+    <article class="project brand brand--bleed-right reveal">
+      <div class="brand__info">
+        <img class="brand__logo" src="assets/img/amarena-logo.jpg" alt="Logo Amarena Dulcería Tradicional">
+        <div class="ruled-text">
+          <p>El proyecto consistió en el desarrollo de la identidad de marca y el sistema de empaque para, un emprendimiento dedicado a la repostería y dulcería tradicional. El diseño busca transmitir elegancia, herencia y un carácter artesanal.</p>
+          <p>La construcción del logotipo se apoya en una tipografía serif de corte clásico, acompañada de la bajada "DULCERÍA TRADICIONAL" en un estilo sans-serif limpio. El rasgo identitario más fuerte es la intervención de la letra 'e' central, la cual fue reemplazada por la ilustración de una cereza (haciendo alusión directa al nombre de la marca), cuyo tallo curvo rompe la caja de texto superior de manera orgánica.</p>
+        </div>
+        <div class="swatches swatches--2">
+          <div class="swatch">
+            <i style="background:#840A26"></i>
+            <p class="swatch__rgbhead">R=132 G=10 B=38</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.º840A26</dd></div>
+              <div><dt>RGB</dt><dd>132, 10, 38</dd></div>
+              <div><dt>HSB</dt><dd>346, 92%, 52%</dd></div>
+              <div><dt>CMYK</dt><dd>29, 100, 73, 37</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+          <div class="swatch">
+            <i style="background:#F8F5F6"></i>
+            <p class="swatch__rgbhead">R=248 G=245 B=246</p>
+            <dl class="swatch__meta">
+              <div><dt>HEX</dt><dd>N.ºF8F5F6</dd></div>
+              <div><dt>RGB</dt><dd>248, 245, 246</dd></div>
+              <div><dt>HSB</dt><dd>340, 1%, 97%</dd></div>
+              <div><dt>CMYK</dt><dd>3, 4, 3, 0</dd></div>
+            </dl>
+            <p class="swatch__ink">TIPO DE TINTA - Proceso</p>
+          </div>
+        </div>
+      </div>
+      <div class="brand__media">
+        <img class="zoom" src="assets/img/amarena.jpg" alt="Caja y papel de envoltorio de Amarena Dulcería Tradicional">
+      </div>
+    </article>
+  </section>
+
+  <!-- ==================== PÁGINAS 12–13: 04·TIPOGRAFÍA (fondo crema fiel al PDF) ==================== -->
+  <section class="section" id="tipografia">
+    <div class="container">
+      <h2 class="chapter reveal"><span>04</span>·Tipografía</h2>
+
+      <!-- Página 12: Elaris (sin título inventado, tal como en el PDF) -->
+      <article class="project tipo-elaris reveal">
+        <div class="tipo-elaris__left">
+          <div class="ruled-text">
+            <p>Elaris es una tipografía de exhibición (display) cuyo diseño nace de la exploración de un concepto abstracto fundamental: la ligereza. Lejos de limitarse a una estructura puramente delgada, el objetivo de la fuente es capturar un dinamismo continuo que evoca fluidez y movimiento, inspirándose en elementos de la naturaleza como el flujo del agua, el deslizamiento de un pez o el paso del aire.</p>
+            <p>El alfabeto está construido a partir de un sistema modular, caracterizado por un dramático juego de contrastes entre astas gruesas y trazos capilares muy delgados. Su rasgo anatómico más distintivo es la incorporación de una curva central que se hace presente de manera constante a lo largo de los glifos. Este recurso morfológico no solo unifica el set de caracteres otorgándole una apariencia elegante y llamativa, sino que es el engranaje principal que dota a la tipografía de su movimiento y ligereza característica.</p>
+          </div>
+          <img class="zoom tipo-elaris__muestra" src="assets/img/elaris-muestra.jpg" alt="Elaris es una tipografía de display este es un ejemplo">
+        </div>
+        <img class="zoom" src="assets/img/elaris-poster.jpg" alt="Póster espécimen de la tipografía Elaris">
+      </article>
+
+      <!-- Página 13: Cianscriptum -->
+      <article class="project">
+        <div class="reveal">
+          <h3 class="project__title">Cianscriptum</h3>
+          <p class="project__sub">Espécimen tipográfico (Taller de Tipografía, ead PUCV)</p>
+        </div>
+
+        <div class="cian-intro reveal">
+          <div class="ruled-text">
+            <p>Desarrollada como proyecto de culminación para el Taller de Tipografía, Cianscriptum es una fuente de autor que nace de la exploración del trazo caligráfico y la traducción del ductus histórico al entorno digital. Su diseño rescata la gestualidad de las escrituras clásicas (con clara inspiración en las formas unciales), logrando una mancha tipográfica con un ritmo orgánico, contrastes dramáticos y un carácter marcadamente expresivo.</p>
+          </div>
+          <div class="plain-text">
+            <p>El alfabeto completo fue construido bajo una rigurosa lógica de unidades compartidas. A través del análisis formal, se identificaron y estandarizaron rasgos estructurales comunes entre familias de glifos (como se evidencia en los grupos a, c, d, e y l, i, n, h). Este método constructivo asegura la coherencia visual de todo el set de caracteres</p>
+          </div>
+        </div>
+
+        <div class="cian-spec reveal">
+          <img class="zoom" src="assets/img/cianscriptum-muestra.jpg" alt="Esto es un ejemplo de la tipografía fuera del espécimen">
+          <img class="zoom" src="assets/img/cianscriptum.jpg" alt="Espécimen tipográfico de Cianscriptum">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 14: 05·ILUSTRACIÓN ==================== -->
+  <section class="section" id="ilustracion">
+    <div class="container">
+      <h2 class="chapter reveal"><span>05</span>·Ilustración</h2>
+
+      <figure class="illus illus--wide reveal">
+        <img class="zoom" src="assets/img/ilus-juego.jpg" alt="Serie de ilustraciones del manual del juego de mesa">
+        <figcaption>Serie de ilustraciones pertenecientes a manual de juego de mesa desarrollado.</figcaption>
+      </figure>
+
+      <figure class="illus illus--wide reveal">
+        <img class="zoom" src="assets/img/ilus-fungi.jpg" alt="Ilustraciones de morfología y reproducción de especies Fungi">
+        <figcaption>Ilustraciones de morfología y reproducción de especies Fungi.</figcaption>
+      </figure>
+
+      <figure class="illus illus--strip reveal">
+        <img class="zoom" src="assets/img/ilus-camion.jpg" alt="Ilustración de operarios pertenecientes al servicio de recolección y limpieza">
+        <img class="zoom" src="assets/img/ilus-vinetas.jpg" alt="Serie de viñetas de los operarios de recolección y limpieza">
+        <figcaption>Serie de ilustraciones tipo viñeta de los operarios pertenecientes al servicio de recolección y limpieza.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 15: CONTRAPORTADA / ¿HABLEMOS? ==================== -->
+  <section class="outro" id="contacto">
+    <div class="hero__stack hero__stack--outro reveal">
+      <div class="card card--front card--outro-top" aria-hidden="true">
+        <span class="w w1">PORTA</span>
+        <span class="w w2">PORTA</span>
+        <span class="w w3">FOLIO</span>
+        <span class="w w4">PORTA</span>
+        <span class="w w5">FOLIO</span>
+        <span class="w w6">FOLIO</span>
+      </div>
+      <div class="card card--talk">
+        <h2>¿HABLEMOS?</h2>
+        <a href="mailto:ppbeltransilva@gmail.com">ppbeltransilva@gmail.com</a>
+        <a href="tel:+56950641391">+56 9 50 6413 91</a>
+        <span class="card__meta card__meta--bottom">Pedro Pablo Beltrán</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Pedro Pablo Beltrán · Diseñador UX/UI &amp; Gráfico</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
