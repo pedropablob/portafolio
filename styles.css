@@ -941,11 +941,21 @@ html.no-anim .card--back, html.no-anim .card--front { animation: none !important
   .fungi-top,
   .fungi-bottom,
   .brand,
-  .brand--nutreet,
+  .brand--bleed-right,
   .tipo-elaris,
   .cian-intro,
   .cian-spec {
     grid-template-columns: 1fr;
+  }
+  .brand--bleed-right {
+    padding-inline: 5vw;
+  }
+  .brand__media {
+    max-width: 100%;
+    justify-self: stretch;
+  }
+  .brand__media .zoom {
+    transform-origin: center;
   }
   .editorial-paisajes__left .ruled-text { margin-top: 24px; }
   .intro-logo { justify-content: flex-start; }
@@ -962,6 +972,9 @@ html.no-anim .card--back, html.no-anim .card--front { animation: none !important
 @media (max-width: 600px) {
   body { font-size: 14px; }
   .section { padding: 78px 6vw; }
+  .section--identidad { padding-inline: 0; }
+  .section--identidad > .container { padding-inline: 6vw; }
+  .brand--bleed-right { padding-inline: 6vw; }
   .about { padding: 80px 5vw 86px; }
   .notebook { padding: 26px 56px 56px 26px; }
   .notebook::before { right: 26px; width: 12px; }
@@ -981,7 +994,7 @@ html.no-anim .card--back, html.no-anim .card--front { animation: none !important
     margin-left: 0;
     gap: 18px;
   }
-  .sticker--pucv { width: 104px; }
+  .sticker--pucv { width: 104px; margin-left: 0; }
   .sticker--ead { width: 150px; }
   .contact-card { width: 100%; padding: 24px 22px; }
   .index { grid-template-columns: 1fr; gap: 36px; }
